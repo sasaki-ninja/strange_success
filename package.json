@@ -1,0 +1,39 @@
+{
+  "name": "server.js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon claude_server.js",
+    "dev": "nodemon random_server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^1.19.4"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.57.0",
+    "anthropic-ai": "^0.0.10",
+    "axios": "^1.11.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "ethers": "^5.6.9",
+    "express": "^4.17.1",
+    "https-proxy-agent": "^7.0.6",
+    "jsdom": "^26.1.0",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^5.12.14",
+    "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
+    "node-telegram-bot-api": "^0.60.0",
+    "openai": "^4.104.0",
+    "passport-jwt": "^4.0.0",
+    "pdfkit": "^0.15.0",
+    "pg": "^8.16.3",
+    "puter": "^1.0.0",
+    "socket.io": "^4.1.2"
+  }
+}

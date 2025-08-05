@@ -1,0 +1,7 @@
+[
+    { "host": "ca1234.nordvpn.com", "port": 80, "country": "Canada", "type": "Obfuscated" }, 
+    { "host": "ca5678.nordvpn.com", "port": 80, "country": "Canada", "type": "Double VPN" }, 
+    { "host": "us1234.nordvpn.com", "port": 80, "country": "USA", "type": "Regular" },
+    { "host": "uk567.nordvpn.com", "port": 80, "country": "UK", "type": "Regular" },
+    { "host": "de345.nordvpn.com", "port": 80, "country": "Germany", "type": "Regular" }
+]
